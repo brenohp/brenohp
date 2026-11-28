@@ -1,7 +1,7 @@
 <div align="center">
   <h1 align="center">Hi there, I'm Breno Padovan 👋</h1>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=0e75b6&center=true&vCenter=true&width=550&lines=Software+Engineer;Backend+%26+Distributed+Systems;Cloud+%26+AI+Infrastructure" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=0e75b6&center=true&vCenter=true&width=580&lines=Software+Engineer;Backend+%26+Distributed+Systems;Cloud+%26+AI+Infrastructure;Python+%7C+Java+%7C+AWS" alt="Typing SVG" />
   </a>
 </div>
 
@@ -10,30 +10,32 @@
 ## 👨‍💻 Professional Summary
 
 <p>
-  <strong>Software Engineer</strong> with a strong focus on <strong>Backend Engineering, Scalable APIs, and AI-driven Infrastructure</strong>. Currently pursuing a Bachelor's degree in Software Engineering and building mission-critical systems with clean architecture, strict static typing, and resilient domain modeling.
+  <strong>Software Engineer</strong> specializing in <strong>Backend Engineering, Distributed Systems, and AI-driven Infrastructure</strong>. Currently pursuing a Bachelor's degree in Software Engineering and building mission-critical services with <strong>Python</strong> and <strong>Java</strong>, prioritizing Clean Architecture, strict static typing, and resilient domain modeling.
 </p>
 
-* 🏗️ **Core Focus:** Designing high-throughput, fault-tolerant RESTful microservices and event-driven architectures.
-* 🧪 **Engineering Rigor:** Dedicated to automated testing (**Pytest**), continuous integration (**CI/CD**), and containerized environments (**Docker**).
-* 🤖 **AI & Cloud:** Implementing intelligent systems, LLM integrations (RAG, Vector DBs), and cloud-native backend infrastructure (**AWS**).
-* 🌍 **Global Mindset:** Practicing daily technical English communication for remote distributed teams worldwide.
+* 🏗️ **Core Focus:** Designing high-throughput, fault-tolerant RESTful microservices, event-driven pipelines, and transactional financial engines.
+* ☕ **Enterprise Backend:** Robust experience building reliable systems leveraging **Python (FastAPI)** and **Java (Spring Boot)**.
+* 🧪 **Engineering Rigor:** Committed to comprehensive automated testing (**Pytest / JUnit**), clean code (SOLID, Design Patterns), and CI/CD pipelines.
+* ☁️ **Cloud & Containers:** Deploying scalable containerized applications with **Docker**, **AWS**, and relational persistence (**PostgreSQL**).
+* 🤖 **AI & Infrastructure:** Developing practical AI integrations with LLM APIs, vector retrieval (RAG), and data validation.
+* 🌍 **Global Communication:** Practicing daily technical English for cross-functional international remote teams.
 * 📫 **Get in touch:** [brenohpadovan@gmail.com](mailto:brenohpadovan@gmail.com)
 
 <br>
 
-## 🛠️ Tech Stack & Architecture
+## 🛠️ Tech Stack & Engineering Toolkit
 
-### **Languages & Backend Core**
+### **Backend Core, Frameworks & Persistence**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,mysql,redis&perline=10" alt="Backend Technologies" />
+    <img src="https://skillicons.dev/icons?i=py,fastapi,java,spring,postgres,redis&perline=10" alt="Backend Core" />
   </a>
 </p>
 
-### **DevOps, Cloud & Tooling**
+### **Cloud Infrastructure, DevOps & Architecture**
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,github,githubactions,linux,vscode&perline=10" alt="DevOps and Cloud" />
+    <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,linux,git,github,postman&perline=10" alt="Cloud and DevOps" />
   </a>
 </p>
 
@@ -63,5 +65,5 @@
 </p>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=brenohp&label=Profile%20views&color=0e75b6&style=flat" alt="brenohp" />
+  <img src="https://komarev.com/ghpvc/?username=brenohp&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </div>
